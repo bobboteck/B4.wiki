@@ -18,4 +18,4 @@ Below is a brief list of the SW of the Robot:
 * Ubuntu Mate 16.04
 
 ### Experiments
-This is a Wiki page with a list of all the experiments performed on and for the robot, click here to see the list.
+This is a Wiki page with a list of all the experiments performed on and for the **Robot**, click [here](https://github.com/bobboteck/B4/wiki/Experiments) to see the list.
