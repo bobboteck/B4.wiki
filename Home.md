@@ -9,7 +9,7 @@ Below is a brief list of the HW components of the Robot:
 * [uNav](http://unav.officinerobotiche.it/technical-specifications/)
 * [uBridge](http://unav.officinerobotiche.it/%C2%B5bridge-technical-specifications/)
 * [Microsoft Kinect](https://it.wikipedia.org/wiki/Microsoft_Kinect)
-* US Sensor, based on [Arduino Nano](https://store.arduino.cc/arduino-nano) with 3 HC/SR04
+* US Sensor, based on [Arduino Nano](https://store.arduino.cc/arduino-nano) with 3 HC-SR04
 
 ## SoftWare of Robot
 Below is a brief list of the SW of the Robot:
