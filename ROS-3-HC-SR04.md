@@ -3,7 +3,7 @@ After connect the Arduino with a USB cable at PINE64, and run the follow command
 
 `$ ll /dev/ttyUSB*`
 
-The response ha like this:
+The response is like this:
 
 `crw-rw---- 1 root dialout 188, 0 Feb 11  2016 /dev/ttyUSB0`
 
