@@ -1,5 +1,5 @@
 To make a test with example code of [ROS-3-HC-SR04](https://github.com/bobboteck/B4/blob/master/experiments/ROS-3-HC-SR04/ROS-3-HC-SR04.ino) the first thing to do is program Arduino Nano with this code.
-After connect the Arduino with a USB cable at PINE64, and run the follow command to check which serial port is used (the USB is used ad virtual serial port).
+After connect the Arduino with a USB cable at PINE64, and run the follow command to check which serial port is used (the USB is used as virtual serial port).
 
 `$ ll /dev/ttyUSB*`
 
