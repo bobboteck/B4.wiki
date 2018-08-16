@@ -1,5 +1,5 @@
 This example [ROS-3-HC-SR04](https://github.com/bobboteck/B4/blob/master/experiments/ROS-3-HC-SR04/ROS-3-HC-SR04.ino) send sonars informations ad ROS TOPIC.
-## Programming Arduino Nano
+## Programming and configure Arduino Nano
 To make a test with example code of  the first thing to do is program Arduino Nano with this code.
 After connect the Arduino with a USB cable at PINE64, and run the follow command to check which serial port is used (the USB is used as virtual serial port).
 
