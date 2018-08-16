@@ -1,3 +1,4 @@
+To male a test 
 `$ ll /dev/ttyUSB*`
 
 `crw-rw---- 1 root dialout 188, 0 Feb 11  2016 /dev/ttyUSB0`
