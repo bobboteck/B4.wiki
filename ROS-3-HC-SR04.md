@@ -37,3 +37,6 @@ To show the data open another  console and run the follow command to show the da
 
 `rostopic echo SonarOneRange_topic`
 
+The output example la show in picture below:
+
+![SonarOneRange_topic](https://github.com/bobboteck/B4/blob/master/experiments/ROS-3-HC-SR04/rostopic-echo-SonarOneRange_topic.PNG)
