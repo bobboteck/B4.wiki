@@ -33,6 +33,8 @@ Open another terminal to run rosserial on ttyUSB0:
 
 `$ rosrun rosserial_python serial_node.py /dev/ttyUSB0`
 
+![rosserial_python](https://github.com/bobboteck/B4/blob/master/experiments/ROS-3-HC-SR04/rosrun-rossserial_python.PNG)
+
 To show the data open another  console and run the follow command to show the data of topic:
 
 `rostopic echo SonarOneRange_topic`
@@ -49,11 +51,11 @@ With PINE64 switched on and running **roscore**, open a new terminal in the VM a
 
 The command **export** is used to reference a remote **roscore**, with the parameter **ROS_MASTER_URI**, that you can find in the terminal you have running **roscore** on the PINE64.
 
-IMG
+![ROS_MASTER_URI](https://github.com/bobboteck/B4/blob/master/experiments/ROS-3-HC-SR04/roscore-ros_master_uri.PNG)
 
 `rosrun rosserial_python serial_node.py /dev/ttyUSB0`
 
 
 `rqt_plot SonarOneRange_topic`
 
-IMG
+![rqt_plot](https://github.com/bobboteck/B4/blob/master/experiments/ROS-3-HC-SR04/rostopic-SonarOneRange-rqt_plot.PNG)
