@@ -40,3 +40,20 @@ To show the data open another  console and run the follow command to show the da
 The output example la show in picture below:
 
 ![SonarOneRange_topic](https://github.com/bobboteck/B4/blob/master/experiments/ROS-3-HC-SR04/rostopic-echo-SonarOneRange_topic.PNG)
+
+## Use rqt_plot with topic
+Because all the GUI tool require a lot fo CPU (and GPU) power, I use a Virtual Machine (in this case an Hyper-V VM on Windows 10), of course on the VM is installed Ubuntu 16.04 and ROS Kinetic.
+With PINE64 switched on and running **roscore**, open a new terminal in the VM and run this command:
+
+`export ROS_MASTER_URI=http://pine64:11311/`
+
+The command **export** is used to reference a remote **roscore**, with the parameter **ROS_MASTER_URI**, that you can find in the terminal you have running **roscore** on the PINE64.
+
+IMG
+
+`rosrun rosserial_python serial_node.py /dev/ttyUSB0`
+
+
+`rqt_plot SonarOneRange_topic`
+
+IMG
