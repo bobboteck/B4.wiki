@@ -53,9 +53,14 @@ The command **export** is used to reference a remote **roscore**, with the param
 
 ![ROS_MASTER_URI](https://github.com/bobboteck/B4/blob/master/experiments/ROS-3-HC-SR04/roscore-ros_master_uri.PNG)
 
+If you have restarted a PINE64, afther the previous example, you need to resrtart rosserial:
+
 `rosrun rosserial_python serial_node.py /dev/ttyUSB0`
 
+Now you can run **rqt_plot** to show grafic data of sensor: 
 
 `rqt_plot SonarOneRange_topic`
+
+In the picture below the graph of sensor.
 
 ![rqt_plot](https://github.com/bobboteck/B4/blob/master/experiments/ROS-3-HC-SR04/rostopic-SonarOneRange-rqt_plot.PNG)
