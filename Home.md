@@ -17,5 +17,5 @@ Below is a brief list of the SW of the Robot:
 * [Robot Operating System](http://www.ros.org/), intalled the Kinetic Kame version
 * [Ubuntu](https://www.ubuntu.com/) Mate 16.04
 
-### Experiments
+## Experiments
 This is a Wiki page with a list of all the experiments performed on and for the **Robot**, click [here](https://github.com/bobboteck/B4/wiki/Experiments) to see the list.
