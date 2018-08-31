@@ -141,3 +141,11 @@ In the picture below the graph of sensor.
 ![rqt_plot](https://github.com/bobboteck/B4/blob/master/experiments/ROS-Range-HC-SR04/ROS-Range-HC-SR04-rqt_plot.PNG)
 
 ### Use RViz with topic on another PC
+
+
+![RViz](https://github.com/bobboteck/B4/blob/master/experiments/ROS-Range-HC-SR04/ROS-Range-HC-SR04-rviz.PNG)
+
+### Use RViz with topic and URDF on another PC
+
+
+![RViz URDF](https://github.com/bobboteck/B4/blob/master/experiments/ROS-Range-HC-SR04/ROS-Range-HC-SR04-rviz-on-URDF.jpg)
