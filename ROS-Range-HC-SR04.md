@@ -1,11 +1,11 @@
-In this experiment I used a **Range message** to send data form **Arduino** to **ROS**, and show it on _topic_, _rqt_plot_ and _rviz_ without and with B4's [URDF](https://github.com/bobboteck/B4/blob/master/b4-description/urdf/b4.urdf) model.
+In this experiment is used a **Range message** to send data form **Arduino** to **ROS**, and show it on _topic_, _rqt_plot_ and _rviz_ without and with B4's [URDF](https://github.com/bobboteck/B4/blob/master/b4-description/urdf/b4.urdf) model.
 
 ## The schema of circuit
 ...
 
 ## Look at the code
-You can see all code [here](https://github.com/bobboteck/B4/blob/master/experiments/ROS-Range-HC-SR04/ROS-Range-HC-SR04.ino), but in this wiki page I report a short description of the most important line.
-The first important line is the include at Range.h file, where defined the properties of object that represents a [Range message](http://docs.ros.org/api/sensor_msgs/html/msg/Range.html).
+All Arduino code is [here](https://github.com/bobboteck/B4/blob/master/experiments/ROS-Range-HC-SR04/ROS-Range-HC-SR04.ino), but in this wiki page is reported a short description of the most important line.
+The first is the include of Range.h file, where defined the properties of object that represents a [Range message](http://docs.ros.org/api/sensor_msgs/html/msg/Range.html).
 
 ```c++
 #include <sensor_msgs/Range.h>
@@ -19,7 +19,7 @@ ros::Publisher pub_range("uSonarRange_topic", &uSonarRangeMsg);
 ```
 
 In the _setup_ function is initialized the **ROS** _Node_ and setting the fixed properties of Range message object.
-As you can see, the _radiation_type_ is set at ULTRASOUND, the _frame_id_ in this case have the same name of topic, but in the definitive version i think to change. The value of _min_range_ and _max_range_ value of the measure that can be considered valid. The _field_of_view_ is the size of the arc that the distance reading is valid for [rad].
+As you can see, the _radiation_type_ is set at ULTRASOUND, the _frame_id_ in this case have the same name of topic, but in the definitive version it will be changed. The value of _min_range_ and _max_range_ value of the measure that can be considered valid. The _field_of_view_ is the size of the arc that the distance reading is valid for [rad].
 
 ```c++
 void setup() 
@@ -51,3 +51,4 @@ nh.spinOnce();
 ```
 
 ## Run
+After assembling the circuit as in the previous diagram, Arduino Nano must be programmed with the code found [here](https://github.com/bobboteck/B4/blob/master/experiments/ROS-Range-HC-SR04/ROS-Range-HC-SR04.ino), and connected to the USB port of the PINE64.
