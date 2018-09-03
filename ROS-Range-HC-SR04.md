@@ -140,13 +140,20 @@ In the picture below the graph of sensor.
 
 ![rqt_plot](https://github.com/bobboteck/B4/blob/master/experiments/ROS-Range-HC-SR04/ROS-Range-HC-SR04-rqt_plot.PNG)
 
-### Use RViz with topic on another PC
+Close the rqt_plot windows to terminate the execution and use the same terminal to the next paragraph.
 
+### Use RViz with topic on another PC
+In the terminal run a command to execute rviz.
+
+```shell
+$ rosrun rviz rviz
+```
+Now in the rviz window click on the **Add** button placed at the bottom left, in the new window select by topic tab, and in the list select **uSonarRange_topic** and click ok. Make sure in the _Global option->Fixed frame_ is selected also **uSonarRange_topic**, if not change the selection or write it. After on RViz you can see the cone that represents the measurement of the sensor.
 
 ![RViz](https://github.com/bobboteck/B4/blob/master/experiments/ROS-Range-HC-SR04/ROS-Range-HC-SR04-rviz.PNG)
 
-### Use RViz with topic and URDF on another PC
-
+### Use RViz with topic and URDF
+[URDF](https://github.com/bobboteck/B4/blob/master/b4-description/urdf/b4.urdf)
 
 ![RViz URDF](https://github.com/bobboteck/B4/blob/master/experiments/ROS-Range-HC-SR04/ROS-Range-HC-SR04-rviz-on-URDF.jpg)
 
