@@ -1,7 +1,7 @@
 In this experiment is used a **Range message** to send data form **Arduino** to **ROS**, and show it on _topic_, _rqt_plot_ and _rviz_ without and with B4's [URDF](https://github.com/bobboteck/B4/blob/master/b4-description/urdf/b4.urdf) model.
 
 ## The schema of circuit
-...
+![Schema of test circuit with HC-SR04](https://github.com/bobboteck/B4/blob/master/experiments/ROS-Range-HC-SR04/ROS-Range-HC-SR04-Schema.PNG)
 
 ## Look at the code
 All Arduino code is [here](https://github.com/bobboteck/B4/blob/master/experiments/ROS-Range-HC-SR04/ROS-Range-HC-SR04.ino), but in this wiki page is reported a short description of the most important line.
