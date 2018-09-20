@@ -103,8 +103,7 @@ Open another terminal to run _rosserial_ on _ttyUSB0_:
 $ rosrun rosserial_python serial_node.py /dev/ttyUSB0
 ```
 
-![rosserial_python](https://github.com/bobboteck/B4/blob/master/experiments/ROS-3-HC-SR04/rosrun-rossserial_python.PNG)
-> **This picture need to be updated!!!**
+![rosserial_python](https://github.com/bobboteck/B4/blob/master/experiments/ROS-Range-HC-SR04/ROS-Range-HC-SR04-rosserial.PNG)
 
 To show the data open another console and run the command below to see the data of _topic_:
 
