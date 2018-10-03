@@ -157,4 +157,4 @@ Now in the rviz window click on the **Add** button placed at the bottom left, in
 ![RViz URDF](https://github.com/bobboteck/B4/blob/master/experiments/ROS-Range-HC-SR04/ROS-Range-HC-SR04-rviz-on-URDF.jpg)
 
 ### VIDEO
-[![B4 and HC-SR04 on RViz](http://img.youtube.com/vi/Ju4ZI3U9Tcw/0.jpg)](http://www.youtube.com/watch?v=Ju4ZI3U9Tcw "B4 and HC-SR04 on RViz")
+[![B4 and HC-SR04 on RViz](http://img.youtube.com/vi/Ju4ZI3U9Tcw/0.jpg)](https://youtu.be/z-OTYw-o3Is "B4 and HC-SR04 on RViz")
